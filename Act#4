@@ -1,0 +1,42 @@
+import 'dart:io';
+
+void main() {
+    print("Enter your name");
+    String? yourName = stdin.readLineSync();
+    print("Yourname name is ${yourName}");
+
+    if(yourName != null && yourName.trim().isNotEmpty) {
+      print("MAGALING!!");
+    } else {
+        print("MALI");
+    }                            
+    print("Email name");
+    String? emailName = stdin.readLineSync();
+    print("EmailName name is ${emailName}");
+
+    if(yourName != null && yourName.trim().isNotEmpty) {
+      print("MAGALING!!");
+    } else {
+        print("MALI");
+    }    
+
+    print("Subject");
+    String? subjectName = stdin.readLineSync();
+    print("SubjectName name is ${subjectName}");
+
+    if(yourName != null && yourName.trim().isNotEmpty) {
+      print("MAGALING!!");
+    } else {
+        print("MALI");
+    }   
+
+    print("Course");
+    String? CourseName = stdin.readLineSync();
+    print("CourseName name is ${CourseName}");
+
+    if(yourName != null && yourName.trim().isNotEmpty) {
+      print("MAGALING!!");
+    } else {
+        print("MALI");
+    }
+}
